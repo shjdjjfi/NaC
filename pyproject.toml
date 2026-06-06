@@ -1,0 +1,9 @@
+[project]
+name = "city-health-demography-justice"
+version = "0.1.0"
+description = "Reproducible city-plan data build for health adaptation, procedural justice, and urban demography."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

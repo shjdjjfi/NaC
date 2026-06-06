@@ -1,0 +1,13 @@
+pandas
+numpy
+pyreadstat
+openpyxl
+rapidfuzz
+country_converter
+pycountry
+unidecode
+requests
+tqdm
+pytest
+geopandas
+pyarrow

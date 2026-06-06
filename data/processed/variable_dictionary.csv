@@ -1,0 +1,2 @@
+variable_name,variable_label,source_dataset,source_file,derivation_rule,unit,allowed_values,missing_value_meaning,notes
+placeholder,Placeholder because final dataset has zero rows,none,none,created to document unavailable inputs,none,none,source data unavailable,Run pipeline after adding public health source.

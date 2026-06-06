@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/c40_procedural_justice/C40-Procedural-Justice/
+data/raw/gudd/urban_demography/

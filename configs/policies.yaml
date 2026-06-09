@@ -1,0 +1,7 @@
+policies:
+  - static_strong
+  - static_cheap
+  - static_fast
+  - retry_only
+  - router_only
+  - flowpilot

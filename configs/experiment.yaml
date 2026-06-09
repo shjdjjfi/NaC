@@ -1,0 +1,13 @@
+seed: 7
+workloads:
+  - data/workloads/mini_deep_research.jsonl
+  - data/workloads/mini_rag.jsonl
+  - data/workloads/mini_ci_triage.jsonl
+conditions:
+  normal: []
+  provider_fault:
+    - provider_id: openai/gpt-strong
+      start_index: 25
+      end_index: 70
+      failure_rate_override: 0.30
+      latency_multiplier: 1.35
